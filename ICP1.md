@@ -9,5 +9,5 @@ Input File 2:[word_list.txt](https://github.com/Maseerah-Muradabadi/Cloudera/blo
 Command Input:
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP1/1.PNG)
 Output:
-https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP1/StartOfFile1.PNG
-https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP1/EndOfFile1.PNG
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP1/StartOfFile1.PNG)
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP1/EndOfFile1.PNG)
