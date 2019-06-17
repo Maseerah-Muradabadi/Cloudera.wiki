@@ -4,7 +4,7 @@ In this lab we learn how to use IntelliJ and SBT tool to perform Hadoop MapReduc
 Input : https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP2/WordCount/src/com/wordcount/WordCount.java
 Input: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_06_2019_01_36_07.png)
 Output: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_06_2019_01_37_42.png)
-https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_06_2019_01_35_28.png
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP2/VirtualBox_cloudera-quickstart-vm-5.13.0-0-virtualbox_17_06_2019_01_35_28.png)
 
 Configurations:
 Needed to change Main Class in Edit Configuration to MapReduce.WordCount. Also added dependencies to the module used
