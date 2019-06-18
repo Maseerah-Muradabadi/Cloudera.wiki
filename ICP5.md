@@ -59,6 +59,27 @@ Step 1: export data into Mysql
 Data from Hive after being transferred to MySql
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/2.5%20exported%20empnew.PNG)
+Part 3
+Choose 1/5 data sets given
+[Complex Datasets](https://github.com/Maseerah-Muradabadi/Cloudera/tree/master/Documentation/ICP5/data)
+1.Create Hive Table and export to MySQL 
+
+For this I have created a table in hive called as shake and loaded the shakespeare input file into the table shake. Next I have created a target mysql table named as shak and then exported the shake hive table into shak mysql table
+
+Step 1: create a table in hive and load the given data file into the table
+
+Step 2: Create a target mysql table with the same structure
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/3.0.PNG)
+
+Step 3: Check if the hive file resides in your hive warehouse and use the export command to export this hive table to mysql table
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/3.1.PNG)
+
+Step 4: Display the mysql table to verify the transfer
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/3.2.PNG)
+
+
 
 **Congigurations**
 
