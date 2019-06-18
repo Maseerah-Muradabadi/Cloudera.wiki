@@ -46,6 +46,9 @@ Step 1: Create table in Hive and load into table
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/2.1%20Show%20tables%20and%20contents.PNG)
 
+Step 2: Create a mysql target table
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP5/2.3%20create%20table%20in%20mysql.PNG)
+
 
 **2) Export Table to MySQL through sqoop**
 
