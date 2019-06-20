@@ -8,9 +8,13 @@ Lesson 6-Solr and Lucene
 [Films dataset](https://github.com/apache/lucene-solr/blob/master/solr/example/films/films.csv)
 
 Step 1: We create logs_conf, generate instancedir and create a collection in solrctl through the terminal
+
 Step 2: Open the 'Solr' tab on cloudera and check if the logNew2 collection was created, go to 'Query' tab and simply execute the already filled in command
+
 Step 3: Next, generate /tmp/films and edit the schema.xml with the required fields according to your films dataset needed that were not predefined by the schema.xml file
+
 Step 4:Create instancedir and collection from the terminal
+
 Step 5: Open Solr and copy paste the films data set under the option'csv' under Document Type in Document and Submit Document. Once Success message received open 'Query' tab and write queries on this dataset
 
 Query 1: Select all records
@@ -57,11 +61,11 @@ Query 5: Display the books whose name include the word 'of' in them
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP6/Select%20all%20where%20name%20includes%20'of'.PNG)
 
-Configurations:
+**Configurations:**
 schema.xml needs to be edited specifying the column fields from your data set films as these fields were not already predefined in this file
 
-Limitations:
+**Limitations:**
 If the fields of schema.xml are not properly defined it will throw errors in solr execution
 
-References:
+**References:**
 [Solr tutorial](http://www.solrtutorial.com/schema - xml.html)
