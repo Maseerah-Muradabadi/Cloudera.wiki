@@ -185,3 +185,61 @@ a.Create a Solr Collection including our own Field Types
 b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use  your innovation to think out of box. Implement atleast 5 nested queries among the 10. 
 c.Record the time execution for the queries.
 
+We have used the dataset Super Heroes 
+
+**Query 1**: returns name, Gender, Race and BMI (Body Mass Index) for each character. BMI is calculated as weight/height2 for metric. The 4th param of fl computes that function.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr1.png)
+
+**Query 2**: returns name, Height and Weight for all Female characters filtered by 0<weight<200 (there are some negative heights and weights in the data). Could be thought of as making a Basketball team.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr2.png)
+
+**Query 3**: returns name, Gender, Height, Weight and Alignment for all characters of unknown race. A list of species for research.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr3.png)
+
+**Query 4**: return all fields for all characters whose Eye color is not blue, green or brown. Basically a list of all characters with abnormal Eye color.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr4.png)
+
+**Query 5**: return all fields for all characters whose Publisher is not Marvel or DC, sorted by publisher and then sorted by name. So basically a list of characters from the small studios.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr5.png)
+
+**Query 6**: return all fields for all characters whose name contains “man” (outer) from all characters whose Gender is Male (inner). So it’s a list of characters with uncreative names.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr6.png)
+
+**Query 7**: - return name, Gender, Race, Height and Weight of all characters who are approximately my size (yes, I fall in those ranges). Weight is inner query and Height is outer.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr7.png)
+
+**Query 8**: return all fields for all characters whose Race is Human (outer) and whose Weight is less than 0 (inner) in descending order by Height. So essentially a list of humans with unknown weight.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr8.png)
+
+**Query 9**: return all fields for all characters whose publisher is Marvel (inner) and whose Alignment is bad (outer) sorted by Race descending and then sorted by name ascending.
+Basically a list of all the Marvel bad guys.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr9.png)
+
+**Query 10**: return all fields for all characters whose Publisher is DC (inner) and whose Hair color is Blond (outer) filtered by Height and Weight in the range of classical attractiveness. So it’s a list of the Blond DC heartthrobs.
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/3.%20Solr/Solr10.png)
+
+**Limitation**
+
+1.We were not able to run MapReduce on Intellij. There were a lot of errors. We shifted to the Eclipse and we perform the logic for the MapReduce Problems.
+2.Eclipse conﬁguration also took some time to understand.
+
+
+**Conclusion**
+
+We have learnt some advanced concepts of Mapreduce, Hive and Apache Solr.
+
+
+**References**
+
+http://stevekrenzel.com/ﬁnding-friends-with-mapreduce
+
