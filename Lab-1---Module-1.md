@@ -55,9 +55,7 @@ Write a report including your algorithm and result screenshots.
 
 **Running the program**
 
-![](https://github.com/Maseerah-
-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Running%20the%20program.PNG)
-
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Running%20the%20program.PNG)
 **Output**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Output.PNG)
@@ -76,43 +74,93 @@ For reference, use the image above and show your implementation through map-redu
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Solution%202.PNG)
 
-Input File 1
+**Input File 1**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Input%20File%201.PNG)
 
-Input File 2 
+**Input File 2 **
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Input%20File%202.PNG)
 
-Input File 3
+**Input File 3**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Input%20File%203.PNG)
 
-Mapper Algorithm
+**Mapper Algorithm**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Mapper%20algorithm.PNG)
 
-Reducer Algorithm
+**Reducer Algorithm**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Reducer%20algorithm%202.PNG)
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Reducer%20algorithm%202.PNG)
 
-Running the program
+**Running the program**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Running%20the%20sec%20program.PNG)
 
-Output
+**Output**
 
-Output File 1
+**Output File 1**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Output%20File%201.PNG)
 
-Output File 2
+**Output File 2**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Output%20File%202.PNG)
 
-Output File 3
+**Output File 3**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Output%20File%203.PNG)
+
+**Question 3**
+
+**3.Consider one of the following use cases,** 
+
+A.Zomato Restaurants Data https://www.kaggle.com/shrutimehta/zomato-restaurants-data
+
+B.Super Heros Dataset https://www.kaggle.com/claudiodavi/superhero-set/data
+
+C.Google Job Skills Dataset https://www.kaggle.com/niyamatalmass/google-job-skills/data
+
+D.Seinfeld Chronicles Dataset https://www.kaggle.com/thec03u5/seinfeld-chronicles/dataHIVE 
+
+**USECASE**
+
+a.Create a Hive Table including Complex Data Types
+
+b.Use built-in functions in your queriesc.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use your innovation to think out of box
+
+**Solution 3**
+
+We have used the Zomato dataset
+
+**Query 1: Display 6 records for has online booking with restaurant id and address**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%201%20-%20Display%206%20records%20for%20has%20online%20booking%20with%20restaurant%20id%20and%20address.PNG)
+
+**Query 2: For country code '14' display restaurant id and restaurant name and order by restaurant id**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%202%20-%20for%20country%20code%2014%20display%20restaurant%20id%20and%20name%20n%20order%20by%20restaurant%20id.PNG)
+
+**Query 3: For locality verbose 'Davenport' show country code**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%203-For%20Davenport%20show%20country%20code.PNG)
+
+**Query 4: Show the Addresses for city Des moines**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%204-%20Addresses%20for%20city%20Des%20moines.PNG)
+
+Query 5: Display table info for country code '14'
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%205%20updated-%20Display%20table%20info%20for%20country%20code%2014.PNG)
+
+Query 6: For restaurant name'Shirley' Display all records
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%206%20-%20for%20restaurant%20Shirley%20Display%20all%20records.PNG)
+
+**Query 7: how 5 records for price range greater than 3**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%207%20-%20Show%205%20records%20for%20price%20range%20greater%20than%203.PNG)
 
