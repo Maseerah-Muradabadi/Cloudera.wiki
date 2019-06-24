@@ -178,3 +178,10 @@ We have used the Zomato dataset
 **Query 10: Show restautant names in city 'Boise'**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%2010%20-%20Show%20restautant%20names%20in%20city%20Boise.PNG)
+
+**SOLR USECASE**
+
+a.Create a Solr Collection including our own Field Types
+b.Perform   10   intuitive   questions   in   Dataset   (e.g.:   pattern   recognition,   topic discussion, most important terms, etc.). Use  your innovation to think out of box. Implement atleast 5 nested queries among the 10. 
+c.Record the time execution for the queries.
+
