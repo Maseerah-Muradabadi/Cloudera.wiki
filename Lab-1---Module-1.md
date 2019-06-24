@@ -78,7 +78,7 @@ For reference, use the image above and show your implementation through map-redu
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Input%20File%201.PNG)
 
-**Input File 2 **
+**Input File 2**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/1.MapReduce/Input%20File%202.PNG)
 
@@ -152,15 +152,29 @@ We have used the Zomato dataset
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%204-%20Addresses%20for%20city%20Des%20moines.PNG)
 
-Query 5: Display table info for country code '14'
+**Query 5: Display table info for country code '14'**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%205%20updated-%20Display%20table%20info%20for%20country%20code%2014.PNG)
 
-Query 6: For restaurant name'Shirley' Display all records
+**Query 6: For restaurant name'Shirley' Display all records**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%206%20-%20for%20restaurant%20Shirley%20Display%20all%20records.PNG)
 
-**Query 7: how 5 records for price range greater than 3**
+**Query 7: Show 5 records for price range greater than 3**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%207%20-%20Show%205%20records%20for%20price%20range%20greater%20than%203.PNG)
 
+**Query 8: Performing an outer join operation by creating a new table zom and joining with table zomato on restaurant id**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%208.1%20-%20New%20table.PNG)
+
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%208.2%20-%20Join%20Operation%20output.PNG)
+
+**Query 9: Display records where average cost for two is more than 25 and limit the output to 2 records**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%209%20-%20Display%20records%20where%20average%20cost%20for%202%20is%20more%20than%2025%20and%20limit%20the%20output%20to%202%20records.PNG)
+
+**Query 10: Show restautant names in city 'Boise'**
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/Lab%201/2.%20Hive%20Query/Query%2010%20-%20Show%20restautant%20names%20in%20city%20Boise.PNG)
