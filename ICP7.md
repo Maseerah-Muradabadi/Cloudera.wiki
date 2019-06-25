@@ -7,11 +7,11 @@ Write a document and include your CQL screen shots for the commands below. Use t
 
 Data set: https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/employee_entries.csv
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/Employee%20Data%20set.PNG)
-**1.List the empno,ename,jobtitle,and hiredate of employee from the employee table.**
 
 Step1: Create a table in cassandra and load the .csv file in it and display the contents of the table created;
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/1.PNG)
 
+**1.List the empno,ename,jobtitle,and hiredate of employee from the employee table.**
 
 Query 1: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/query%201.PNG)
 
