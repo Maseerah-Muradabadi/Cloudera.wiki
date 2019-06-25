@@ -9,6 +9,10 @@ Data set: https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentat
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/Employee%20Data%20set.PNG)
 **1.List the empno,ename,jobtitle,and hiredate of employee from the employee table.**
 
+Step1: Create a table in cassandra and load the .csv file in it and display the contents of the table created;
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/1.PNG)
+
+
 Query 1: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/query%201.PNG)
 
 **2.List the name,salary of the employees who are clerks.**
@@ -23,7 +27,8 @@ Query 3: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documen
 
 **4.List name and annual salary of all the employees.**
 
-Query 4: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/Query%204.PNG)
+Query 4
+: ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP7/Query%204.PNG)
 
 **5.List the department name & deptno for departments having deptno.>=20**
 
