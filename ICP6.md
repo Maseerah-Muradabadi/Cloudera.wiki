@@ -31,7 +31,7 @@ Query 3: Give all the details for the film '12B'
 
 Query 4: Select and display the films whose genre is 'Thriller'
 
-![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP6/Films%20data%20-Query%203%20-%20info%20on%20film%20'12B'.PNG)
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP6/Films%20data-Query%204-%20films%20with%20the%20genre%20thriller.PNG)
 
 Query 5: Show films whose genre is 'Drama' and whose id is '/en/hans_oc_hennes'
 
