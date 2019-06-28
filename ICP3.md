@@ -69,7 +69,7 @@ For the above two matrices the output file part-m-00000 gets created with the fo
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP3/Output%20file.PNG)
 
-**Running the program on Cloudera Terminal by creating two input files: **
+**Running the program on Cloudera Terminal by creating two input files:**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP3/M%20and%20N%20from%20terminal.PNG)
 
@@ -80,3 +80,21 @@ For the above two matrices the output file part-m-00000 gets created with the fo
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP3/File%20created%20in%20hadoop.PNG)
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP3/Part-r-00000%20from%20cloudera%20browser.PNG)
+
+The source code to this program is here:
+[src](https://github.com/Maseerah-Muradabadi/Cloudera/tree/master/Source/ICP%203%20MatrixMultiply-master)
+
+**Configurations:**
+
+Editing configurations is a very important task of any java program on editor. Here is how I had to edit mine:
+
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP3/configuration%20for%20intellij.PNG)
+
+**Limitations:**
+
+There are no limitations I discovered on this code. I tried running the code by input created in the same project->module->input and also by creating them on the cloudera terminal and copying it to HDFS to run the code. Yet, careful approach is need to edit configurations and debugging the java code and also while declaring the jar file on the terminal to run code outside intelliJ.
+
+**References:**
+
+[1. ](https://lendap.wordpress.com/2015/02/16/matrix-multiplication-with-mapreduce/)
+[2. ](https://stackoverflow.com/questions/1082580/how-to-build-jars-from-intellij-properly)
