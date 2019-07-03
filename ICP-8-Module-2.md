@@ -2,7 +2,7 @@ Name: Maseerah Muradabadi ID:20
 Spark ICP 8 Module 2
 
 Link to Video for ICP 8 Module 2 Lesson 1 
-[Secondaru Sorting](https://www.loom.com/share/1fb4276c58374d8aa62dcce1675191f5)
+[Secondary Sorting](https://www.loom.com/share/1fb4276c58374d8aa62dcce1675191f5)
 
 **Introduction:**
 
