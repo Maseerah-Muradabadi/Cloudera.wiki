@@ -66,7 +66,7 @@ Query 1 and 2:Import the dataset and create data frames directly on import and 2
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20inner%20join.PNG)
 
 **Output for right Outer join():**
-https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG
+![]https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG
 
 **Query 2: Using 2 aggregate functions, avg() and count():**
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.2%20agg%20fn%201.PNG)
@@ -77,7 +77,7 @@ https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%20
 **Output for count():**
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.22%20output%202.PNG)
 
-**Query 3: fetch 13th Row in the dataset. **
+**Query 3: fetch 13th Row in the dataset.**
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.3%20row%2013.PNG)
 
 **Output showing all records in the row 13:**
