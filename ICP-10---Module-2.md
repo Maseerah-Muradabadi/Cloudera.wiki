@@ -1,7 +1,7 @@
 **Name: Maseerah Muradabadi**
 **Class ID: 20**
 
-**Module 2- Lesson 3 Spark Sql and Data Frames **
+**Module 2- Lesson 3 Spark Sql and Data Frames**
 
 **Introduction:**
 In this ICP we have imported a file and carried out many queries on this imported .csv file and the queries are similar to SQL but are running on large data set. We also learned how to create a new data frames in spark
@@ -27,28 +27,36 @@ In this ICP we have imported a file and carried out many queries on this importe
 
 **Solution:** Lets take each query step-wise
 
-Query 1 and 2:Import the dataset and create data frames directly on import and 2.Save data to file.
+**Query 1 and 2:Import the dataset and create data frames directly on import and 2.Save data to file.**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.1%20Import%20Read%20show%20data.PNG)
 
 **Output for the imported dataset:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.1%20output.PNG)
 
 **Query 3: Check for Duplicate records in the dataset.**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.3%20distinct%20code.PNG)
 
 **Output for all distinct records:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.3%20distinct%20values.PNG)
 
-**Query 4: Apply Union operation on the dataset and order the output by CountryName alphabetically. **
+**Query 4: Apply Union operation on the dataset and order the output by CountryName alphabetically.**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.4%20union%20operation.PNG)
 
 **Output after using union:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.4%20union%20operation.PNG)
 
 **Query 5: Use Groupby Query based on treatment.**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.5%20groupBy(treatmet).PNG)
 
 **Output for groupBy:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.5%20output.PNG)
 
 **Question 2:** 
