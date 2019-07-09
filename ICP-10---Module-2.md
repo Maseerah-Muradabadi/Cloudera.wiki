@@ -68,27 +68,35 @@ In this ICP we have imported a file and carried out many queries on this importe
 **Solution:** 
 
 **Query 1: creating 2 join(), inner and right outer joins:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20join().PNG)
 
 **Output for inner join():**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20inner%20join.PNG)
 
 **Output for right Outer join():**
+
 ![]https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG
 
 **Query 2: Using 2 aggregate functions, avg() and count():**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.2%20agg%20fn%201.PNG)
 
 **Output for avg():**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.22%20output%201.PNG)
 
 **Output for count():**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.22%20output%202.PNG)
 
 **Query 3: fetch 13th Row in the dataset.**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.3%20row%2013.PNG)
 
 **Output showing all records in the row 13:**
+
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.3%20output.PNG)
 
 **Limitations:**
