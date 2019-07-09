@@ -77,7 +77,7 @@ In this ICP we have imported a file and carried out many queries on this importe
 
 **Output for right Outer join():**
 
-![]https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG)
 
 **Query 2: Using 2 aggregate functions, avg() and count():**
 
