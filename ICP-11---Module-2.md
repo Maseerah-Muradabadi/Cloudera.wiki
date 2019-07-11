@@ -1,4 +1,4 @@
-**Name: Maseerah Muradabadi **
+**Name: Maseerah Muradabadi**
 **Class ID: 20**
 
 **Module 2 - Lesson 4 - Spark Streaming**
@@ -53,6 +53,8 @@ Step 1: We need to create a new scala file that can do word count on the log fil
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP11/output%202.1.PNG)
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP11/output%202.2.PNG)
+
+The entire source code can be found [here](https://github.com/Maseerah-Muradabadi/Cloudera/tree/master/Source/ICP11%20Src%20Code)
 
 **Limitations:**
 
