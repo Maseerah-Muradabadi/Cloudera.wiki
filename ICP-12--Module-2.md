@@ -61,6 +61,7 @@ Output:
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP12/7.%20vertex%20show.PNG)
 
 8.Show some edges
+
 Output:
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP12/8.%20Edges%20show.PNG)
@@ -80,6 +81,7 @@ Output:
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP12/10.%20Vertex%20Out-Degree.PNG)
 
 11.Apply the motif findings.
+
 Code:
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP12/11%20motif%20code.PNG)
 
