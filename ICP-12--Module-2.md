@@ -95,5 +95,6 @@ If there is no path between say 'a' and 'b' then intermediate vertices that are 
 **References:**
 
 1.] https://graphframes.github.io/user-guide.html
+
 2.] https://databricks.com/blog/2016/03/03/introducing-graphframes.html
 
