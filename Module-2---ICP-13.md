@@ -16,7 +16,7 @@ The entire code for this ICP is [here](https://github.com/Maseerah-Muradabadi/Cl
 3. Graph frame jar file
 
 
-1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
+**1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.**
 
 **Solution:** To create the graph we have performed a union operation on all the starting vertices with all the ending vertices along with the edges, that are created with the start and end terminal as source and destination
 
