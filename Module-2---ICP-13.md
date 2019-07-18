@@ -15,7 +15,6 @@ The entire code for this ICP is [here](https://github.com/Maseerah-Muradabadi/Cl
 2. Scala Pluggin
 3. Graph frame jar file
 
-**Question 1: **
 
 1.Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
@@ -23,11 +22,10 @@ The entire code for this ICP is [here](https://github.com/Maseerah-Muradabadi/Cl
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/screenshots%20ICP%2013/1%20create%20vertices.PNG)
 
-**Question 2: **
 
 **2.Triangle Count**
 
-**Solution: **  The triangle is a three-node small graph, where every two nodes are connected. It counts the triangles passing through each vertex using a straightforward algorithm:
+**Solution:**  The triangle is a three-node small graph, where every two nodes are connected. It counts the triangles passing through each vertex using a straightforward algorithm:
 
 Compute the set of neighbors for each vertex;
 For each edge compute the intersection of the sets and send the count to both vertices;
@@ -37,7 +35,6 @@ Compute the sum at each vertex and divide by two since each triangle is counted 
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/screenshots%20ICP%2013/trianglecount.png)
 
-**Question 3:**
 
 **3.Find Shortest Paths w.r.t. Landmarks**
 
@@ -45,11 +42,12 @@ Compute the sum at each vertex and divide by two since each triangle is counted 
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/screenshots%20ICP%2013/3%20shortest%20path%20new.PNG)
 
-**Question 4:**
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/screenshots%20ICP%2013/Shotest%20path.PNG)
+
 
 **4.Apply Page Rank algorithm on the dataset.**
 
-**Solution: **
+**Solution:**
 
 The PageRank algorithm outputs a probability distribution used to represent the likelihood that a person randomly clicking on links will arrive at any particular page. PageRank can be calculated for collections of documents of any size. It is assumed in several research papers that the distribution is evenly divided among all documents in the collection at the beginning of the computational process. The PageRank computations require several passes, called “iterations”, through the collection to adjust approximate PageRank values to more closely reflect the theoretical true value.
 
@@ -59,7 +57,6 @@ PageRank is initialized to the same value for all pages. In the original form of
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/screenshots%20ICP%2013/pagerank.png)
 
-**Question 5:**
 
 **5.Save graphs generated to a file.**
 
