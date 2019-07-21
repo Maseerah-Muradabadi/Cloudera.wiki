@@ -88,7 +88,7 @@ In this ICP we have imported a file and carried out many queries on this importe
 
 **Output for count():**
 
-![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.1%20right%20outer%20join.PNG)
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/2.22%20output%202.PNG)
 
 **Query 3: fetch 13th Row in the dataset.**
 
