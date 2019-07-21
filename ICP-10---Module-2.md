@@ -49,8 +49,7 @@ In this ICP we have imported a file and carried out many queries on this importe
 
 **Output after using union:**
 
-![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.4%20union%20operation.PNG)
-
+![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.4%20output.PNG)
 **Query 5: Use Groupby Query based on treatment.**
 
 ![](https://github.com/Maseerah-Muradabadi/Cloudera/blob/master/Documentation/ICP%2010/1.5%20groupBy(treatmet).PNG)
